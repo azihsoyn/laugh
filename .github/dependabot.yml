@@ -1,0 +1,7 @@
+version: 2
+updates:
+  # Bumps rust-toolchain.toml to each new stable Rust.
+  - package-ecosystem: rust-toolchain
+    directory: /
+    schedule:
+      interval: weekly

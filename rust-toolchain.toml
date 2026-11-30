@@ -1,0 +1,6 @@
+# The Rust laugh is developed and checked with. Dependabot bumps it as
+# new stable releases come out; the minimum supported Rust stays the
+# `rust-version` in Cargo.toml.
+[toolchain]
+channel = "1.100.1"
+components = ["rustfmt", "clippy"]
